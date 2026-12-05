@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" role="img"><title>Rewind</title><desc>A filmstrip with one selected scene, illustrating natural-language search for a video moment.</desc>
+<defs><pattern id="holes" width="52" height="27" patternUnits="userSpaceOnUse"><rect x="7" y="6" width="34" height="13" rx="4" fill="#c7ad85"/></pattern>
+<clipPath id="still"><rect x="527" y="155" width="420" height="262"/></clipPath><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#38253e"/><stop offset=".61" stop-color="#915362"/><stop offset="1" stop-color="#f4ad72"/></linearGradient></defs>
+<rect width="1260" height="600" fill="#211c22"/><rect x="20" y="20" width="1220" height="560" fill="none" stroke="#775a46" stroke-width="2"/>
+<g transform="rotate(-9 790 320)"><rect x="275" y="115" width="1050" height="342" rx="9" fill="#100e12" stroke="#725b4b" stroke-width="2"/>
+<rect x="298" y="123" width="1020" height="26" fill="url(#holes)" opacity=".7"/><rect x="298" y="425" width="1020" height="26" fill="url(#holes)" opacity=".7"/>
+<path d="M292 155h210v262H292zM972 155h343v262H972z" fill="#453744"/><path d="M292 317l81-73 83 64 46-55v164H292zm680 7l103-100 76 77 91-49 73 60v105H972z" fill="#65535a"/>
+<g clip-path="url(#still)"><rect x="527" y="155" width="420" height="262" fill="url(#sky)"/><circle cx="819" cy="242" r="45" fill="#ffe0a2"/><path d="M527 335l105-78 74 53 69-37 74 34 98-60v170H527z" fill="#584357"/><path d="M527 366l90-23 106 6 132-17 92 16v69H527z" fill="#2a2b3d"/><path d="M658 417c17-35 55-48 167-73-55 20-90 27-92 73" fill="#cb906f"/><g fill="#171c28" stroke="#171c28" stroke-linecap="round" stroke-width="5"><circle cx="749" cy="318" r="6"/><path d="M749 329l-3 17-12 16m12-16 12 16m-10-29 13 8m-13-8-9 9" fill="none"/></g></g>
+<rect x="527" y="155" width="420" height="262" fill="none" stroke="#ffcc7d" stroke-width="6"/></g>
+<path d="M21 20h527l-122 560H21Z" fill="#211c22"/><path d="M31 36h23m-23 0v23m0 505h23m-23 0v-23" fill="none" stroke="#b49672" stroke-width="2"/>
+<text x="76" y="142" fill="#ffcb81" font-family="monospace" font-size="22" letter-spacing="4">VIDEO MOMENT SEARCH</text>
+<text x="68" y="319" fill="#fff0d7" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="114" letter-spacing="-7">Rewind</text>
+<text x="77" y="389" fill="#e1c9ad" font-family="Arial,sans-serif" font-size="29">Find the scene you remember.</text>
+<text x="899" y="527" fill="#ffc882" font-family="monospace" font-size="23" letter-spacing="3">THE MATCHED MOMENT</text></svg>

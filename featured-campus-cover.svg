@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" role="img"><title>AI Campus Assistant</title><desc>An open notebook annotated with source references and a study tab, representing answers from course materials.</desc>
+<defs><pattern id="paper" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".75" fill="#b6afa0" opacity=".34"/></pattern></defs>
+<rect width="1260" height="600" fill="#f3ebd8"/><rect width="1260" height="600" fill="url(#paper)"/><path d="M719 0h541v600H663Z" fill="#dfe1c9"/><path d="M76 82h1108m-1108 430h1108" stroke="#6b7561" stroke-width="2"/>
+<text x="78" y="130" fill="#3c5647" font-family="monospace" font-size="21" font-weight="bold" letter-spacing="4">STUDY FROM YOUR SOURCES</text>
+<text x="70" y="246" fill="#203b32" font-family="Georgia,serif" font-size="105" font-weight="bold" letter-spacing="-5">AI Campus</text>
+<text x="70" y="354" fill="#203b32" font-family="Georgia,serif" font-size="108" font-style="italic" letter-spacing="-5">Assistant</text>
+<text x="78" y="425" fill="#395347" font-family="Arial,sans-serif" font-size="31">Ask, trace the source, then practice.</text>
+<g transform="rotate(-12 919 303)"><path d="M735 150q90-32 183 4 83-38 186-9v291q-93-18-186 12-96-35-183-14z" fill="#334d3d"/>
+<path d="M746 136q86-30 172 11 86-42 171-15v285q-88-18-171 18-83-37-172-17z" fill="#fffaea" stroke="#395347" stroke-width="3"/><path d="M918 147v288" stroke="#8d907b" stroke-width="2"/>
+<g stroke="#a1a18a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M773 209q56-8 116 10m-116 35q56-8 116 10m-116 17q56-8 116 10m-116 44q56-8 116 10m-116 17q56-8 116 10m54-156q55-18 113-12m-113 38q55-18 113-12m-113 65q55-18 113-12m-113 39q55-18 113-12"/></g>
+<path d="M772 237q52-9 111 9" stroke="#f2cb6b" stroke-width="15" opacity=".75" stroke-linecap="round"/><path d="M948 268c-18-24-42-35-69-25" fill="none" stroke="#aa492e" stroke-width="3" stroke-dasharray="5 5"/>
+<circle cx="957" cy="273" r="22" fill="#ad4e34"/><text x="957" y="282" text-anchor="middle" fill="#fff8e4" font-family="Georgia,serif" font-weight="bold" font-size="25">1</text><path d="M1043 119h28v87l-14-13-14 13z" fill="#d5a14c"/></g>
+<text x="79" y="551" fill="#4f6655" font-family="monospace" font-size="20" letter-spacing="3">COURSE NOTES  /  CITATIONS  /  QUIZZES</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" role="img"><title>ScopeGraph</title><desc>A code change has a blast radius: a dependency blueprint with a highlighted path to source evidence.</desc>
+<defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#2d4d71" stroke-width="1.5"/></pattern></defs>
+<rect width="1260" height="600" fill="#101e38"/><path d="M611 0H1260V600H582Z" fill="#162d4e"/><path d="M611 0H1260V600H582Z" fill="url(#grid)"/>
+<path d="M48 48h40m-40 0v40m1164-40h-40m40 0v40m0 464h-40m40 0v-40m-1164 40h40m-40 0v-40" stroke="#597b9b" stroke-width="2" fill="none"/>
+<g fill="none" stroke="#678dad" stroke-width="2"><circle cx="904" cy="295" r="221" stroke-dasharray="7 8"/><circle cx="904" cy="295" r="155" opacity=".8"/><circle cx="904" cy="295" r="88" opacity=".8"/><path d="M904 70v450M681 295h446" opacity=".55"/></g>
+<path d="M904 295L838 237 734 165M904 295L819 397 757 459M904 295L1051 248 1112 179M1051 248l62 110M819 397l124 55" fill="none" stroke="#8eacca" stroke-width="3"/>
+<g fill="#182f50" stroke="#9ab9d3" stroke-width="3"><circle cx="838" cy="237" r="11"/><circle cx="734" cy="165" r="11"/><circle cx="819" cy="397" r="11"/><circle cx="757" cy="459" r="11"/><circle cx="1112" cy="179" r="11"/><circle cx="1113" cy="358" r="11"/><circle cx="943" cy="452" r="11"/></g>
+<path d="M904 295L1051 248 1094 101h86" fill="none" stroke="#ff9877" stroke-width="5"/><circle cx="1051" cy="248" r="13" fill="#ff9877"/><circle cx="904" cy="295" r="32" fill="#ff9877"/><path d="M890 295h28m-14-14v28" stroke="#15233b" stroke-width="5"/>
+<text x="1156" y="86" fill="#ffb59c" text-anchor="end" font-family="monospace" font-weight="bold" font-size="21">SOURCE EVIDENCE</text>
+<text x="79" y="128" fill="#98b9d2" font-family="monospace" font-size="23" letter-spacing="4">CODE IMPACT ANALYSIS</text>
+<text x="75" y="319" fill="#f1f4f8" font-family="Arial,sans-serif" font-size="100" font-weight="bold" letter-spacing="-6">ScopeGraph</text>
+<path d="M80 355h90" stroke="#ff9877" stroke-width="6"/><text x="80" y="421" fill="#c5d5e5" font-family="Arial,sans-serif" font-size="34">See what a change can break.</text></svg>
