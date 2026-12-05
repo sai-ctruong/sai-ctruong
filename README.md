@@ -75,7 +75,7 @@ career_goal: AI Engineer / Machine Learning Engineer
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/teehihi/scam-maze"><img src="./featured-scammaze.webp" width="100%" alt="Vietnamese street at dusk with a motorbike and a glowing shield" /></a>
+      <a href="https://github.com/teehihi/scam-maze"><img src="./featured-scammaze-poster.svg" width="100%" alt="SCAMMAZE poster showing the two choices after a recipient mismatch at Phin Nhỏ" /></a>
       <h3><a href="https://github.com/teehihi/scam-maze">SCAMMAZE</a></h3>
       <p><strong>A first-person 3D game about recognizing everyday scams in Vietnam.</strong></p>
       <p>My contributions: interactive thesis desk and bilingual character audio.</p>
@@ -87,7 +87,7 @@ career_goal: AI Engineer / Machine Learning Engineer
       <p><a href="https://github.com/teehihi/scam-maze">Repository</a> · <a href="https://github.com/teehihi/scam-maze#in-game-screenshots">Gameplay screenshots</a> · <a href="https://scammaze.fun/">Website</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/teehihi/scope-graph"><img src="./featured-scopegraph.webp" width="100%" alt="Dependency graph with a highlighted path to an impacted node" /></a>
+      <a href="https://github.com/teehihi/scope-graph"><img src="./featured-scopegraph-poster.svg" width="100%" alt="ScopeGraph poster showing a change flowing through dependencies to direct and indirect impacts" /></a>
       <h3><a href="https://github.com/teehihi/scope-graph">ScopeGraph</a></h3>
       <p><strong>Source-grounded code impact analysis with dependency graphs and traceable evidence.</strong></p>
       <p>My contribution: an offline evaluation and a review packet for disputed predictions.</p>
@@ -101,7 +101,7 @@ career_goal: AI Engineer / Machine Learning Engineer
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sai-ctruong/Rewind"><img src="./featured-rewind.webp" width="100%" alt="Search lens focusing on a selected moment in a video timeline" /></a>
+      <a href="https://github.com/sai-ctruong/Rewind"><img src="./featured-rewind-poster.svg" width="100%" alt="Rewind poster showing a text query matched to a specific video moment" /></a>
       <h3><a href="https://github.com/sai-ctruong/Rewind">Rewind</a></h3>
       <p><strong>Multimodal search for exact video moments by text, image or conversation.</strong></p>
       <p>On 51 labeled examples, VLM reranking raised Hit@1 from 33.3% to 54.9%.</p>
@@ -113,7 +113,7 @@ career_goal: AI Engineer / Machine Learning Engineer
       <p><a href="https://github.com/sai-ctruong/Rewind">Repository</a> · <a href="https://github.com/sai-ctruong/Rewind#readme">Product preview</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sai-ctruong/AI-campus-assistant"><img src="./featured-ai-campus-assistant.webp" width="100%" alt="Study documents linked to chat answers by glowing citations" /></a>
+      <a href="https://github.com/sai-ctruong/AI-campus-assistant"><img src="./featured-ai-campus-assistant-poster.svg" width="100%" alt="AI Campus Assistant poster showing a course note linked to a cited answer" /></a>
       <h3><a href="https://github.com/sai-ctruong/AI-campus-assistant">AI Campus Assistant</a></h3>
       <p><strong>A study assistant that answers questions about PDFs, slides and notebooks with source citations.</strong></p>
       <p>Hybrid retrieval, reranking, quiz and flashcard generation, and notebook explanations.</p>
@@ -143,7 +143,7 @@ career_goal: AI Engineer / Machine Learning Engineer
   </tr>
 </table>
 
-<sub>Cover illustrations are AI-generated, not product screenshots.</sub>
+<sub>Covers illustrate each project concept; they are not product screenshots.</sub>
 
 ---
 
