@@ -72,102 +72,78 @@ career_goal: AI Engineer / Machine Learning Engineer
 
 ## Featured AI Projects
 
-> Each card shows **live star & fork counts** via the GitHub API (shields.io) — they update in real time, no manual editing needed.
-
 <table>
   <tr>
-    <td width="50%">
-      <h3>🧠 AI Campus Assistant</h3>
-      <p><strong>RAG study assistant — turns PDFs, slides & notebooks into a source-cited chatbot.</strong></p>
-      <p>Focus: Hybrid RAG + reranking, Google Gemini, quiz/flashcard generation, Vietnamese voice mode.</p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/teehihi/scam-maze"><img src="./featured-scammaze.webp" width="100%" alt="Vietnamese street at dusk with a motorbike and a glowing shield" /></a>
+      <h3><a href="https://github.com/teehihi/scam-maze">SCAMMAZE</a></h3>
+      <p><strong>A first-person 3D game about recognizing everyday scams in Vietnam.</strong></p>
+      <p>My contributions: interactive thesis desk and bilingual character audio.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=three.js&amp;logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/github/stars/teehihi/scam-maze?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
+      </p>
+      <p><a href="https://github.com/teehihi/scam-maze">Repository</a> · <a href="https://github.com/teehihi/scam-maze#in-game-screenshots">Gameplay screenshots</a> · <a href="https://scammaze.fun/">Website</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/teehihi/scope-graph"><img src="./featured-scopegraph.webp" width="100%" alt="Dependency graph with a highlighted path to an impacted node" /></a>
+      <h3><a href="https://github.com/teehihi/scope-graph">ScopeGraph</a></h3>
+      <p><strong>Source-grounded code impact analysis with dependency graphs and traceable evidence.</strong></p>
+      <p>My contribution: an offline evaluation and a review packet for disputed predictions.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Code%20Intelligence-147D72?style=flat-square" alt="Code Intelligence" />
+        <img src="https://img.shields.io/badge/AI%20Evaluation-238636?style=flat-square" alt="AI Evaluation" />
+        <img src="https://img.shields.io/github/stars/teehihi/scope-graph?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
+      </p>
+      <p><a href="https://github.com/teehihi/scope-graph">Repository</a> · <a href="https://www.scopegraph.top/">Web demo</a> · <a href="https://github.com/teehihi/scope-graph#demo--product-preview">Product preview</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sai-ctruong/Rewind"><img src="./featured-rewind.webp" width="100%" alt="Search lens focusing on a selected moment in a video timeline" /></a>
+      <h3><a href="https://github.com/sai-ctruong/Rewind">Rewind</a></h3>
+      <p><strong>Multimodal search for exact video moments by text, image or conversation.</strong></p>
+      <p>On 51 labeled examples, VLM reranking raised Hit@1 from 33.3% to 54.9%.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/VLM%20Reranking-8250DF?style=flat-square" alt="VLM Reranking" />
+        <img src="https://img.shields.io/github/stars/sai-ctruong/Rewind?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
+      </p>
+      <p><a href="https://github.com/sai-ctruong/Rewind">Repository</a> · <a href="https://github.com/sai-ctruong/Rewind#readme">Product preview</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sai-ctruong/AI-campus-assistant"><img src="./featured-ai-campus-assistant.webp" width="100%" alt="Study documents linked to chat answers by glowing citations" /></a>
+      <h3><a href="https://github.com/sai-ctruong/AI-campus-assistant">AI Campus Assistant</a></h3>
+      <p><strong>A study assistant that answers questions about PDFs, slides and notebooks with source citations.</strong></p>
+      <p>Hybrid retrieval, reranking, quiz and flashcard generation, and notebook explanations.</p>
       <p>
         <img src="https://img.shields.io/badge/RAG-238636?style=flat-square" alt="RAG" />
-        <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React-0969DA?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+        <img src="https://img.shields.io/github/stars/sai-ctruong/AI-campus-assistant?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
       </p>
-      <p>
-        <a href="https://ai-rag-assistant-pi.vercel.app"><img src="https://img.shields.io/badge/🚀%20Live%20Demo-Try%20it-238636?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/AI-campus-assistant?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/AI-campus-assistant?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🧩 Maze Escape — Pathfinding AI</h3>
-      <p><strong>2D maze game & visualizer for classic AI search algorithms, built with Python + Pygame.</strong></p>
-      <p>Focus: A*, UCS, Greedy, BFS, DFS, Hill Climbing & Beam Search — with strategic cost-aware AI pathfinding and evasion.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Search%20Algorithms-00599C?style=flat-square" alt="Search Algorithms" />
-        <img src="https://img.shields.io/badge/Pathfinding-238636?style=flat-square" alt="Pathfinding" />
-        <img src="https://img.shields.io/badge/Pygame-FFB000?style=flat-square" alt="Pygame" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/Game-Escape-Maze?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/Game-Escape-Maze?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
+      <p><a href="https://github.com/sai-ctruong/AI-campus-assistant">Repository</a> · <a href="https://ai-rag-assistant-pi.vercel.app/">Web demo</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>🔊 SoundClassify — CNN vs AST</h3>
-      <p><strong>Benchmarking dangerous-sound classification: custom CNN vs Audio Spectrogram Transformer.</strong></p>
-      <p>Focus: Deep learning, spectrogram visualization, side-by-side model comparison, PyTorch + Flask demo.</p>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/sai-ctruong/TrafficVision-AI"><img src="./featured-trafficai.webp" width="50%" alt="Illustrated road intersection with vehicle detection boxes" /></a>
+      <h3><a href="https://github.com/sai-ctruong/TrafficVision-AI">TrafficVision-AI</a></h3>
+      <p><strong>A desktop computer vision app for vehicle detection, multi-object tracking and traffic video analysis.</strong></p>
+      <p>Built with the course team using YOLO, ByteTrack and OpenCV.</p>
       <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/Transformer-FF6F00?style=flat-square&logo=huggingface&logoColor=white" alt="Transformer" />
-        <img src="https://img.shields.io/badge/Audio%20AI-8A2BE2?style=flat-square" alt="Audio AI" />
+        <img src="https://img.shields.io/badge/YOLO-6430C4?style=flat-square" alt="YOLO" />
+        <img src="https://img.shields.io/badge/ByteTrack-0969DA?style=flat-square" alt="ByteTrack" />
+        <img src="https://img.shields.io/badge/OpenCV-137D70?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/github/stars/sai-ctruong/TrafficVision-AI?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
       </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/Sound-classify-AST-CNN?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/Sound-classify-AST-CNN?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🚦 TrafficVision-AI</h3>
-      <p><strong>AI-powered traffic monitoring system using Computer Vision.</strong></p>
-      <p>Focus: vehicle detection, traffic analysis, image/video processing, dashboard.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Computer%20Vision-1f6feb?style=flat-square" alt="Computer Vision" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/TrafficVision-AI?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/TrafficVision-AI?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🤖 AI Agentic LLMs</h3>
-      <p><strong>Experiments with AI agents, tool-use and autonomous LLM workflows.</strong></p>
-      <p>Focus: AI agents, LLM orchestration, reasoning systems, workflow automation.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Agentic%20AI-238636?style=flat-square" alt="Agentic AI" />
-        <img src="https://img.shields.io/badge/LLM-8A2BE2?style=flat-square" alt="LLM" />
-        <img src="https://img.shields.io/badge/Automation-FFB000?style=flat-square" alt="Automation" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/AI_Agentic_LLMs?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/AI_Agentic_LLMs?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🎮 Flappy Bird — Gesture Control</h3>
-      <p><strong>Play Flappy Bird with hand gestures via real-time computer vision.</strong></p>
-      <p>Focus: Hand tracking, gesture recognition, real-time video processing, human-computer interaction.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Computer%20Vision-1f6feb?style=flat-square" alt="Computer Vision" />
-        <img src="https://img.shields.io/badge/MediaPipe-00A98F?style=flat-square" alt="MediaPipe" />
-        <img src="https://img.shields.io/badge/Real--Time-FF6F00?style=flat-square" alt="Real-Time" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/sai-ctruong/flappy-bird-gesture?style=flat-square&logo=github&label=Stars&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/sai-ctruong/flappy-bird-gesture?style=flat-square&logo=github&label=Forks&color=58A6FF" alt="Forks" />
-      </p>
+      <p><a href="https://github.com/sai-ctruong/TrafficVision-AI">Repository</a></p>
     </td>
   </tr>
 </table>
+
+<sub>Cover illustrations are AI-generated, not product screenshots.</sub>
 
 ---
 
