@@ -75,19 +75,7 @@ career_goal: AI Engineer / Machine Learning Engineer
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/teehihi/scam-maze"><img src="./featured-scammaze-original.png" width="100%" alt="SCAMMAZE Escape the Scam cover with a neon-lit Vietnamese street" /></a>
-      <h3><a href="https://github.com/teehihi/scam-maze">SCAMMAZE</a></h3>
-      <p><strong>A first-person 3D game about recognizing everyday scams in Vietnam.</strong></p>
-      <p>My contributions: interactive thesis desk and bilingual character audio.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=three.js&amp;logoColor=white" alt="Three.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/github/stars/teehihi/scam-maze?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
-      </p>
-      <p><a href="https://github.com/teehihi/scam-maze">Repository</a> · <a href="https://github.com/teehihi/scam-maze#in-game-screenshots">Gameplay screenshots</a> · <a href="https://scammaze.fun/">Website</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/teehihi/scope-graph"><img src="./featured-scopegraph-cover.svg" width="100%" alt="ScopeGraph dependency blueprint with a highlighted path to source evidence" /></a>
+      <a href="https://github.com/teehihi/scope-graph"><img src="./cover-scopegraph.png" width="100%" alt="ScopeGraph code impact analysis cover" /></a>
       <h3><a href="https://github.com/teehihi/scope-graph">ScopeGraph</a></h3>
       <p><strong>Source-grounded code impact analysis with dependency graphs and traceable evidence.</strong></p>
       <p>My contribution: an offline evaluation and a review packet for disputed predictions.</p>
@@ -98,10 +86,8 @@ career_goal: AI Engineer / Machine Learning Engineer
       </p>
       <p><a href="https://github.com/teehihi/scope-graph">Repository</a> · <a href="https://www.scopegraph.top/">Web demo</a> · <a href="https://github.com/teehihi/scope-graph#demo--product-preview">Product preview</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sai-ctruong/Rewind"><img src="./featured-rewind-cover.svg" width="100%" alt="Rewind filmstrip with the matched video moment highlighted" /></a>
+      <a href="https://github.com/sai-ctruong/Rewind"><img src="./cover-rewind.png" width="100%" alt="Rewind semantic video moment search cover" /></a>
       <h3><a href="https://github.com/sai-ctruong/Rewind">Rewind</a></h3>
       <p><strong>Multimodal search for exact video moments by text, image or conversation.</strong></p>
       <p>On 51 labeled examples, VLM reranking raised Hit@1 from 33.3% to 54.9%.</p>
@@ -112,8 +98,24 @@ career_goal: AI Engineer / Machine Learning Engineer
       </p>
       <p><a href="https://github.com/sai-ctruong/Rewind">Repository</a> · <a href="https://github.com/sai-ctruong/Rewind#readme">Product preview</a></p>
     </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/teehihi/scam-maze"><img src="./cover-scammaze.png" width="78%" alt="ScamMaze collage showing university life, investigation and everyday scam choices" /></a>
+      <h3><a href="https://github.com/teehihi/scam-maze">SCAMMAZE</a></h3>
+      <p><strong>A first-person 3D game about recognizing everyday scams in Vietnam.</strong></p>
+      <p>My contributions: interactive thesis desk and bilingual character audio.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=three.js&amp;logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/github/stars/teehihi/scam-maze?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=238636" alt="GitHub stars" />
+      </p>
+      <p><a href="https://github.com/teehihi/scam-maze">Repository</a> · <a href="https://github.com/teehihi/scam-maze#in-game-screenshots">Gameplay screenshots</a> · <a href="https://scammaze.fun/">Website</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sai-ctruong/AI-campus-assistant"><img src="./featured-campus-cover.svg" width="100%" alt="AI Campus Assistant illustrated study notebook with a source citation" /></a>
+      <a href="https://github.com/sai-ctruong/AI-campus-assistant"><img src="./cover-ai-campus-assistant.png" width="100%" alt="AI Campus Assistant study and source citation cover" /></a>
       <h3><a href="https://github.com/sai-ctruong/AI-campus-assistant">AI Campus Assistant</a></h3>
       <p><strong>A study assistant that answers questions about PDFs, slides and notebooks with source citations.</strong></p>
       <p>Hybrid retrieval, reranking, quiz and flashcard generation, and notebook explanations.</p>
@@ -125,10 +127,8 @@ career_goal: AI Engineer / Machine Learning Engineer
       </p>
       <p><a href="https://github.com/sai-ctruong/AI-campus-assistant">Repository</a> · <a href="https://ai-rag-assistant-pi.vercel.app/">Web demo</a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/sai-ctruong/TrafficVision-AI"><img src="./featured-trafficai.webp" width="50%" alt="Illustrated road intersection with vehicle detection boxes" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sai-ctruong/TrafficVision-AI"><img src="./cover-trafficvision-ai.png" width="100%" alt="TrafficVision-AI vehicle detection and tracking cover" /></a>
       <h3><a href="https://github.com/sai-ctruong/TrafficVision-AI">TrafficVision-AI</a></h3>
       <p><strong>A desktop computer vision app for vehicle detection, multi-object tracking and traffic video analysis.</strong></p>
       <p>Built with the course team using YOLO, ByteTrack and OpenCV.</p>
