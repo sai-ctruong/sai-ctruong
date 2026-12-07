@@ -78,7 +78,7 @@ career_goal: AI Engineer / Machine Learning Engineer
       <a href="https://github.com/teehihi/scope-graph"><img src="./cover-scopegraph.png" width="100%" alt="ScopeGraph code impact analysis cover" /></a>
       <h3><a href="https://github.com/teehihi/scope-graph">ScopeGraph</a></h3>
       <p><strong>Source-grounded code impact analysis with dependency graphs and traceable evidence.</strong></p>
-      <p>My contribution: an offline evaluation and a review packet for disputed predictions.</p>
+      <p><strong>My contributions (AI core):</strong> Built <a href="https://github.com/teehihi/scope-graph/commit/eccf4d57121683a31f52cbef207b91f09cce5fd4">screenshot-aware hybrid retrieval</a> and <a href="https://github.com/teehihi/scope-graph/commit/b8f8f5d4287d9df3a908b178f39c786872a0125f">opt-in AI provider routing</a> by pipeline stage. Traced <a href="https://github.com/teehihi/scope-graph/commit/f70e42e62b52b6a28c2b83fb7193b44554a4bccf">configuration reads</a>, separated source-backed impacts from unsupported suggestions, and built replayable offline evaluations and a review packet for disputed predictions.</p>
       <p>
         <img src="https://img.shields.io/badge/Code%20Intelligence-147D72?style=flat-square" alt="Code Intelligence" />
         <img src="https://img.shields.io/badge/AI%20Evaluation-238636?style=flat-square" alt="AI Evaluation" />
@@ -104,7 +104,7 @@ career_goal: AI Engineer / Machine Learning Engineer
       <a href="https://github.com/teehihi/scam-maze"><img src="./cover-scammaze.png" width="78%" alt="ScamMaze collage showing university life, investigation and everyday scam choices" /></a>
       <h3><a href="https://github.com/teehihi/scam-maze">SCAMMAZE</a></h3>
       <p><strong>A first-person 3D game about recognizing everyday scams in Vietnam.</strong></p>
-      <p>My contributions: interactive thesis desk and bilingual character audio.</p>
+      <p><strong>My contributions (gameplay engineering):</strong> Implemented <a href="https://github.com/teehihi/scam-maze/commit/5ac28635a8bf43f59795b912637c2a12bbe3f5b4">Chapter 1 scam logic</a> for player decisions and evidence deductions, built interactive phone and laptop interfaces, and added an <a href="https://github.com/teehihi/scam-maze/pull/73">in-game thesis desk</a> with Vietnamese Telex input. Contributed to save/restart testing and integrated <a href="https://github.com/teehihi/scam-maze/pull/152">bilingual character audio</a> for Linh, Alex, and Cô Ba.</p>
       <p>
         <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=three.js&amp;logoColor=white" alt="Three.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
